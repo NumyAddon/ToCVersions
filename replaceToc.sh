@@ -1,10 +1,10 @@
 #!/usr/bin/env bash
 
 if [ -z "${midnight}" ]; then
-  midnight=120107
+  midnight="120107,120200"
 fi
 if [ -z "${retail}" ]; then
-  retail=120107
+  retail="120107,120200"
 fi
 if [ -z "${forever}" ]; then
   forever=16001
